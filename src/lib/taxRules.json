@@ -1,0 +1,129 @@
+{
+  "currentFY": "2025-26",
+  "newRegime": {
+    "label": "New Tax Regime (Default)",
+    "slabs": [
+      { "min": 0, "max": 400000, "rate": 0 },
+      { "min": 400001, "max": 800000, "rate": 5 },
+      { "min": 800001, "max": 1200000, "rate": 10 },
+      { "min": 1200001, "max": 1600000, "rate": 15 },
+      { "min": 1600001, "max": 2000000, "rate": 20 },
+      { "min": 2000001, "max": 2400000, "rate": 25 },
+      { "min": 2400001, "max": null, "rate": 30 }
+    ],
+    "standardDeduction": 75000,
+    "rebate87A": { "limit": 1200000, "maxRebate": 60000 },
+    "cess": 4,
+    "surcharge": [
+      { "min": 0, "max": 5000000, "rate": 0 },
+      { "min": 5000001, "max": 10000000, "rate": 10 },
+      { "min": 10000001, "max": 20000000, "rate": 15 },
+      { "min": 20000001, "max": 50000000, "rate": 25 },
+      { "min": 50000001, "max": null, "rate": 25 }
+    ]
+  },
+  "oldRegime": {
+    "label": "Old Tax Regime",
+    "slabs": [
+      { "min": 0, "max": 250000, "rate": 0 },
+      { "min": 250001, "max": 500000, "rate": 5 },
+      { "min": 500001, "max": 1000000, "rate": 20 },
+      { "min": 1000001, "max": null, "rate": 30 }
+    ],
+    "standardDeduction": 50000,
+    "rebate87A": { "limit": 500000, "maxRebate": 12500 },
+    "cess": 4,
+    "section80C": 150000,
+    "section80D": {
+      "self": 25000,
+      "selfSenior": 50000,
+      "parents": 25000,
+      "parentsSenior": 50000
+    },
+    "section80TTA": 10000,
+    "section24b": 200000,
+    "nps80CCD": 50000
+  },
+  "epf": {
+    "employeeRate": 12,
+    "employerEPFRate": 3.67,
+    "employerEPSRate": 8.33,
+    "maxBasicForEPF": null,
+    "adminChargeRate": 0.5
+  },
+  "gratuity": {
+    "factor": 15,
+    "divisor": 26,
+    "maxAmount": 2500000,
+    "minYears": 5
+  },
+  "professionalTax": {
+    "andhra_pradesh": 2500,
+    "assam": 2500,
+    "bihar": 2500,
+    "chhattisgarh": 2500,
+    "goa": 2500,
+    "gujarat": 2500,
+    "jharkhand": 2500,
+    "karnataka": 2400,
+    "kerala": 2500,
+    "madhya_pradesh": 2500,
+    "maharashtra": 2500,
+    "manipur": 2500,
+    "meghalaya": 2500,
+    "mizoram": 2500,
+    "nagaland": 0,
+    "odisha": 2500,
+    "puducherry": 2500,
+    "punjab": 0,
+    "rajasthan": 2500,
+    "sikkim": 0,
+    "tamil_nadu": 0,
+    "telangana": 2500,
+    "tripura": 2500,
+    "uttar_pradesh": 0,
+    "uttarakhand": 0,
+    "west_bengal": 2500,
+    "delhi": 0,
+    "haryana": 0,
+    "himachal_pradesh": 0,
+    "jammu_kashmir": 0
+  },
+  "hra": {
+    "metroPercentage": 50,
+    "nonMetroPercentage": 40,
+    "metroCities": ["mumbai", "delhi", "kolkata", "chennai", "bangalore", "hyderabad"]
+  },
+  "stateLabels": {
+    "andhra_pradesh": "Andhra Pradesh",
+    "assam": "Assam",
+    "bihar": "Bihar",
+    "chhattisgarh": "Chhattisgarh",
+    "delhi": "Delhi",
+    "goa": "Goa",
+    "gujarat": "Gujarat",
+    "haryana": "Haryana",
+    "himachal_pradesh": "Himachal Pradesh",
+    "jammu_kashmir": "Jammu & Kashmir",
+    "jharkhand": "Jharkhand",
+    "karnataka": "Karnataka",
+    "kerala": "Kerala",
+    "madhya_pradesh": "Madhya Pradesh",
+    "maharashtra": "Maharashtra",
+    "manipur": "Manipur",
+    "meghalaya": "Meghalaya",
+    "mizoram": "Mizoram",
+    "nagaland": "Nagaland",
+    "odisha": "Odisha",
+    "puducherry": "Puducherry",
+    "punjab": "Punjab",
+    "rajasthan": "Rajasthan",
+    "sikkim": "Sikkim",
+    "tamil_nadu": "Tamil Nadu",
+    "telangana": "Telangana",
+    "tripura": "Tripura",
+    "uttar_pradesh": "Uttar Pradesh",
+    "uttarakhand": "Uttarakhand",
+    "west_bengal": "West Bengal"
+  }
+}
